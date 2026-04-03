@@ -1,5 +1,16 @@
+import { useState } from "react";
 function Jokes(joke) {
-    console.log(joke);
+    // console.log(joke);
+    const [isShown, setIsShown] = useState(false)
+
+
+    function toggleBtn() {
+        setIsShown((prev) => {
+            return !prev 
+        })
+    }
+    console.log(isShown);
+
 
     return (
 
@@ -7,7 +18,8 @@ function Jokes(joke) {
         <section className="joke-card">
             <div className="card-info">
                 <h4>{joke.setup}</h4>
-                <p>{joke.punchline}</p>
+                {isShown === true && <p>{joke.punchline}</p>}
+                <button onClick={toggleBtn}>Show Punchline</button>
             </div>
         </section>
         // <section className="joke-card">

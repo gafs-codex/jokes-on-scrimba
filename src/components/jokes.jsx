@@ -6,7 +6,7 @@ function Jokes(joke) {
 
     function toggleBtn() {
         setIsShown((prev) => {
-            return !prev 
+            return !prev
         })
     }
     console.log(isShown);
@@ -19,7 +19,7 @@ function Jokes(joke) {
             <div className="card-info">
                 <h4>{joke.setup}</h4>
                 {isShown === true && <p>{joke.punchline}</p>}
-                <button onClick={toggleBtn}>Show Punchline</button>
+                <button onClick={toggleBtn}>{isShown ? "Hide" : "Show"} Punchline</button>
             </div>
         </section>
         // <section className="joke-card">

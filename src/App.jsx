@@ -8,6 +8,7 @@ import JokeHeader from './components/Hjoke'
 import jokesData from './joke'
 import Jokes from './components/jokes'
 import JokerEx from './components/joker'
+import Message from './components/message'
 
 function App() {
   const jokeElement = jokesData.map((jokes) => {
@@ -23,7 +24,8 @@ function App() {
       <main className='jokes'>
         {jokeElement}
       </main>
-      <JokerEx />
+      {/* <JokerEx /> */}
+      <Message />
     </>
 
     //     //   <div className='jokes'>
